@@ -72,9 +72,8 @@ SITE = {
             "I\u2019m Belle Dorhout Mees, a Dutch business developer based in Tbilisi. "
             "I help companies find their way into Central Asia and the Caucasus.",
             "Before starting C.A.K.E. I worked as Business Development Manager at the "
-            "Benelux Chamber of Commerce in Kazakhstan, where I grew the number of Dutch "
-            "members by 23%. As Sales Coordinator at Closing Company I coached a B2B sales "
-            "team, oversaw the CRM and closed deals of up to \u20ac80,000.",
+            "Benelux Chamber of Commerce in Kazakhstan and managed a Ukrainian refugee "
+            "center in The Netherlands. ",
             "My studies in Philosophy (University of Amsterdam) and in Russian and Eastern "
             "European languages and cultures (University of Groningen) taught me to ask "
             "the right questions and to read a region on its own terms.",
