@@ -78,9 +78,7 @@ SITE = {
             ("Based in", "Tbilisi, Georgia"),
             ("Languages", "Dutch, English, Russian, French"),
             ("Background", "Business development, sales and market entry"),
-            ("Education", "MA Philosophy, University of Amsterdam"),
-                ("BA European Languages and Cultures, University of Groningen")
-                ("BA Philosophy, University of Groningen")
+            ("Education", "MA Philosophy, University of Amsterdam; BA Philosophy and BA European Languages and Cultures, University of Groningen"),
         ],
     },
 
