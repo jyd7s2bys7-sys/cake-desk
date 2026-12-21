@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% set page_title = (site.name ~ " | " ~ site.full_name) if page.path == "/" else (page.title ~ " | " ~ site.name) %}
+    {% set page_desc = page.description or site.tagline %}
+    <title>{{ page_title }}</title>
+    <meta name="description" content="{{ page_desc }}">
+    <meta property="og:title" content="{{ page_title }}">
+    <meta property="og:description" content="{{ page_desc }}">
+    <meta property="og:image" content="https://{{ site.domain }}/static/images/steppe.jpg">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <div class="wrap bar">
+            <a href="/" class="logo">{{ site.name }}</a>
+            <nav aria-label="Main">
+                <a href="/#services">Services</a>
+                <a href="/about"{% if page.path == "/about" %} class="active" aria-current="page"{% endif %}>About me</a>
+                <a href="/media"{% if page.path == "/media" %} class="active" aria-current="page"{% endif %}>Media &amp; references</a>
+                <a href="/#contact">Contact</a>
+                <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+            </nav>
+            <div class="clocks" aria-label="Local time">
+                <span>NL <b data-tz="Europe/Amsterdam">--:--</b></span>
+                <span>GE <b data-tz="Asia/Tbilisi">--:--</b></span>
+            </div>
+        </div>
+    </header>
+
+    <main>{% block content %}{% endblock %}</main>
+
+    <footer class="site-footer">
+        <div class="wrap bar">
+            <span>{{ site.name }} &middot; {{ site.full_name }}</span>
+            <a href="#top">Back to top &uarr;</a>
+            <span>&copy; {{ site.year }}</span>
+        </div>
+    </footer>
+    <script src="/static/app.js" defer></script>
+</body>
+</html>

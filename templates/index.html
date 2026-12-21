@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="hero">
+    <img src="/static/images/steppe.jpg" alt="A road across the steppe with a truck and snow-capped mountains">
+    <div class="wrap hero-text">
+        <h1>{{ site.full_name }}</h1>
+        <p class="lead">{{ site.tagline }}</p>
+        <ul class="keywords">
+            {% for k in site.keywords %}<li>{{ k }}</li>{% endfor %}
+        </ul>
+    </div>
+</section>
+
+<section id="about" class="wrap split">
+    <div>
+        <p class="kicker">01 &mdash; About</p>
+        {% for para in site.about %}<p class="big">{{ para }}</p>{% endfor %}
+        <p><a href="/about">More about me &rarr;</a></p>
+    </div>
+    <img class="photo tall" src="/static/images/hero.jpg" alt="Striped hills in red and green with an old white car" loading="lazy">
+</section>
+
+<section id="services" class="wrap">
+    <p class="kicker">02 &mdash; Services</p>
+    <ol class="services">
+        {% for s in site.services %}
+        <li>
+            <span class="num">{{ "%02d"|format(loop.index) }}</span>
+            <h3>{{ s.title }}</h3>
+            <p>{{ s.text }}{% if s.link %} <a href="{{ s.link.url }}" target="_blank" rel="noopener">{{ s.link.label }}</a>{% endif %}</p>
+        </li>
+        {% endfor %}
+    </ol>
+</section>
+
+<section id="contact" class="wrap split">
+    <img class="photo" src="/static/images/balcony.jpg" alt="A wooden balcony with laundry in the old town of Tbilisi" loading="lazy">
+    <div>
+        <p class="kicker">03 &mdash; Contact</p>
+        <h2>Let&rsquo;s talk about your plans for the region.</h2>
+        <dl class="contact">
+            <dt>Name</dt><dd>{{ site.contact_name }}</dd>
+            <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+            {% if site.whatsapp %}<dt>WhatsApp</dt><dd><a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener">Message on WhatsApp</a></dd>{% endif %}
+            {% if site.phone %}<dt>Phone</dt><dd><a href="tel:{{ site.phone|replace(' ', '') }}">{{ site.phone }}</a></dd>{% endif %}
+            <dt>LinkedIn</dt><dd><a href="{{ site.linkedin }}" target="_blank" rel="noopener">Profile</a></dd>
+        </dl>
+    </div>
+</section>
+
+<div class="band" role="img" aria-label="Detail of Uzbek suzani embroidery"></div>
+
+<section class="wrap map-section" aria-label="Map">
+    <div class="map" id="map" tabindex="0">
+        <div class="map-stage" id="stage">
+            <img src="/static/images/map.svg" alt="Map of Central Asia and the Caucasus" draggable="false" loading="lazy">
+        </div>
+        <button class="map-hint" id="hint" type="button">Click to explore the map</button>
+        <div class="map-ctrl" id="ctrl" hidden>
+            <button type="button" id="zin" aria-label="Zoom in">+</button>
+            <button type="button" id="zout" aria-label="Zoom out">&minus;</button>
+            <button type="button" id="zclose" aria-label="Close">&times;</button>
+        </div>
+    </div>
+    <ol class="cities">
+        {% for c in site.cities %}<li>{{ c }}</li>{% endfor %}
+    </ol>
+</section>
+
+{% endblock %}

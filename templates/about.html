@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+{% set a = site.about_page %}
+
+<section class="wrap page-head">
+    <p class="kicker">{{ a.kicker }}</p>
+    <h1>{{ a.heading }}</h1>
+    {% if a.intro %}<p class="lead">{{ a.intro }}</p>{% endif %}
+</section>
+
+<section class="wrap split bio">
+    {% if a.photo %}
+    <img class="photo tall" src="{{ a.photo }}" alt="{{ a.photo_alt }}">
+    {% endif %}
+    <div>
+        {% for para in a.bio %}<p class="{{ 'big' if loop.first else 'body' }}">{{ para }}</p>{% endfor %}
+        <dl class="contact facts">
+            {% for label, value in a.facts %}<dt>{{ label }}</dt><dd>{{ value }}</dd>{% endfor %}
+        </dl>
+        <p class="actions">
+            <a class="btn" href="/#contact">Get in touch</a>
+            <a class="btn ghost" href="/media">Media &amp; references</a>
+        </p>
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+{% set m = site.media_page %}
+
+<section class="wrap page-head">
+    <p class="kicker">{{ m.kicker }}</p>
+    <h1>{{ m.heading }}</h1>
+    {% if m.intro %}<p class="lead">{{ m.intro }}</p>{% endif %}
+</section>
+
+<section class="wrap">
+    <h2 class="sub">In the media</h2>
+    {% if m.media %}
+    <ul class="rows">
+        {% for item in m.media %}
+        <li>
+            <span class="meta">{{ item.outlet }}{% if item.date %} &middot; {{ item.date }}{% endif %}</span>
+            <a class="title" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }} &nearr;</a>
+        </li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">Coming soon.</p>
+    {% endif %}
+</section>
+
+<section class="wrap">
+    <h2 class="sub">Clients &amp; partners</h2>
+    {% if m.references %}
+    <ul class="rows">
+        {% for r in m.references %}
+        <li>
+            <span class="meta">{{ r.role }}</span>
+            <div>
+                {% if r.url %}<a class="title" href="{{ r.url }}" target="_blank" rel="noopener">{{ r.name }} &nearr;</a>
+                {% else %}<span class="title">{{ r.name }}</span>{% endif %}
+                {% if r.quote %}<blockquote>&ldquo;{{ r.quote }}&rdquo;</blockquote>{% endif %}
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">Coming soon.</p>
+    {% endif %}
+</section>
+
+<section class="wrap cta">
+    <p class="big">Want to work together?</p>
+    <p class="actions"><a class="btn" href="/#contact">Get in touch</a></p>
+</section>
+
+{% endblock %}
