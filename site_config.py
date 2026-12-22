@@ -74,7 +74,7 @@ SITE = {
             "Before starting C.A.K.E. I worked as Business Development Manager at the "
             "Benelux Chamber of Commerce in Kazakhstan and managed a Ukrainian refugee "
             "center in The Netherlands. ",
-            "My studies in Philosophy (University of Amsterdam) and in Russian and Eastern "
+            "My studies in Philosophy (University of Amsterdam) and in Eastern "
             "European languages and cultures (University of Groningen) taught me to ask "
             "the right questions and to read a region on its own terms.",
         ],
@@ -93,11 +93,13 @@ SITE = {
     # ------------------------------------------------------------------
     "media_page": {
         "kicker": "In the media & references",
-        "heading": "Seen, quoted and trusted",
+        "heading": "Read more about me",
         "intro": "Where my work has been featured, and the people and organisations "
                  "I work with.",
         # Elke vermelding: outlet, title, url, date (date mag je weglaten)
         "media": [
+            # {"WE Project": "We Project Media", "Inspiring People": "Dutch expat on moving to Kazakhstan and why she decided to foster business between two countries",
+            # "https://weproject.media/en/articles/detail/dutch-expat-on-moving-to-kazakhstan-and-why-she-decided-to-foster-business-between-two-countries/", "date": "16-10-2026"},
             # {"outlet": "Naam van het medium", "title": "Titel van het artikel",
             #  "url": "https://...", "date": "March 2026"},
         ],
