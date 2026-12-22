@@ -26,7 +26,7 @@ img { max-width: 100%; display: block; }
 .logo { font-size: 1.4rem; letter-spacing: .08em; text-decoration: none; }
 .site-header nav { display: flex; gap: 22px; font-size: .92rem; }
 .site-header nav a { text-decoration: none; white-space: nowrap; }
-.clocks { display: flex; flex-wrap: wrap; gap: 6px 14px;
+.clocks { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .clocks b { color: var(--ink); font-weight: 600; }
 .site-footer { border-top: 1px solid var(--line); margin-top: 80px; font-size: .85rem; color: var(--muted); }
 
