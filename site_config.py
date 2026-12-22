@@ -99,11 +99,13 @@ SITE = {
         # Elke vermelding: outlet, title, url, date (date mag je weglaten)
         "media": [
             {
-                "Interview": "We Project Media", "Inspiring People": "Dutch expat on moving to Kazakhstan and why she decided to foster business between two countries",
-                "https://weproject.media/en/articles/detail/dutch-expat-on-moving-to-kazakhstan-and-why-she-decided-to-foster-business-between-two-countries/", "date": "16-10-2024",
-            }
-         
+                "outlet": "We Project Media",
+                "title": "Inspiring People: Dutch expat on moving to Kazakhstan and why she decided to foster business between two countries",
+                "url": "https://weproject.media/en/articles/detail/dutch-expat-on-moving-to-kazakhstan-and-why-she-decided-to-foster-business-between-two-countries/",
+                "date": "16-10-2024",
+            },
         ],
+         
         # Elke referentie: name, role, url (optioneel), quote (optioneel)
         "references": [
             {
