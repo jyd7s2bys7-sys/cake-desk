@@ -19,7 +19,7 @@ SITE = {
     # --- Contactgegevens ---
     "contact_name": "Belle Dorhout Mees",
     "email": "b.j.dorhoutmees@gmail.com",
-    "whatsapp": "31636165632",   # alleen cijfers met landcode
+    "whatsapp": "31636156532",   # alleen cijfers met landcode
     "phone": "+995 505053458",
     "linkedin": "https://www.linkedin.com/in/belle-dorhout-mees-454634155/",
     "about": [
